@@ -1,16 +1,28 @@
-# music_player
+🎵 Music Player
 
-A new Flutter project.
+A simple Flutter music player application built with Bloc for state management.
+Supports multiple platforms including Android, iOS, Web, and Desktop.
 
-## Getting Started
+🚀 Features
 
-This project is a starting point for a Flutter application.
+Play / Pause audio
 
-A few resources to get you started if this is your first Flutter project:
+Bloc state management
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Cross-platform Flutter app
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+🛠 Tech Stack
+
+Flutter & Dart
+
+Bloc
+
+📦 Installation
+git clone https://github.com/AlaaQutishat/music_player.git
+cd music_player
+flutter pub get
+flutter run
+
+📜 License
+
+Open source project.
